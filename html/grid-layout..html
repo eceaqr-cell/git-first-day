@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+            .item:nth-child(1){
+                background-color: deepskyblue;
+                grid-column: 1/span 2;
+            }
+            .item:nth-child(2){
+                background-color: deeppink;
+                grid-column-start: 3;
+                grid-row: 1/span 2;
+            }
+            .item:nth-child(3){
+                background-color:green;
+        }
+        .item:nth-child(4){
+                background-color: blueviolet
+        }
+        .container-1{
+            display: grid;
+            grid-template-columns: 200px 300px 400px;
+            width: 500px;
+            grid-template-rows: 100px;
+        }
+        .container-2{
+            display: grid;
+            grid-template-columns: 1fr 1fr 2fr;
+            width: 1000px;
+            margin: 25px;
+        }
+        
+        .container-3{
+            display: grid;
+            grid-template-columns: 1fr 3rem 25% 2fr;
+            width: 1000px;
+            height: 300px;
+            margin: 25px;
+        }
+        .container-4{
+            display: grid;
+            /* grid-template-columns: 100px 100px 100px 100px; */
+            grid-template-columns: repeat(4, 100px);
+            grid-template-columns: repeat(2, 100px);
+            height: 300px;
+            margin: 25px;
+        }
+        .container-5{
+            display: grid;
+        }
+        .container-6{
+            display: grid;
+            grid-template-columns: repeat(3, 100px);
+            height: 300px;
+            margin: 25px;
+        }
+        .item-6{
+            background-color: chocolate;
+
+        }
+        .item-6:nth-child(1) {
+            grid-column-start: 3;
+            grid-column-start: 1;
+            background-color: chartreuse;
+        }
+        .item:nth-child(2){
+            grid-column-start: 3;
+            grid-row-start: 1;
+            grid-row-end: 3;
+            background-color: rgb(215, 18, 169);
+        }
+    </style>
+</head>
+<body>
+    <div class="container-1">
+        <div class="item">item-1</div>
+        <div class="item">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et vero repellat non commodi inventore voluptates impedit tempora. Culpa laudantium temporibus fuga! Explicabo delectus nulla laudantium minima voluptatem doloremque cupiditate? Temporibus?</div>
+        <div class="item">item-3</div>
+        <div class="item">item-4</div>
+    </div>
+    <div class="container-2">
+        <div class="item">item-1</div>
+        <div class="item">item-2</div>
+        <div class="item">item-3</div>
+        <div class="item">item-4</div>
+        </div>
+        <div class="container-3">
+        <div class="item">item-1</div>
+        <div class="item">item-2</div>
+        <div class="item">item-3</div>
+        <div class="item">item-4</div>
+        </div>
+        <div class="container-4">
+        <div class="item">item-1</div>
+        <div class="item">item-2</div>
+        <div class="item">item-3</div>
+        <div class="item">item-4</div>
+        </div>
+        <div class="container-5">
+        <div class="item">item-1</div>
+        <div class="item">item-2</div>
+        <div class="item">item-3</div>
+        <div class="item">item-4</div>
+        </div>
+        <div class="container-6">
+        <div class="item-6">item-1</div>
+        <div class="item-6">item-2</div>
+        <div class="item-6">item-3</div>
+        <div class="item-6">item-4</div>
+        </div>
+</body>
+</html>

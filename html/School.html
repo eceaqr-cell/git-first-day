@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+            .row{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:10px;
+  max-width:700px;
+}
+
+.field label{
+  display:block;
+  margin-bottom:1px;
+  font-weight:600;
+}
+
+.field input,
+.field select{
+  width:90%;
+  padding:12px;
+  border:2px solid blue;
+  border-radius:9px;
+  font-size:15px;
+}
+
+.field input::placeholder{
+  color:#aaa;
+}
+
+    </style>
+  </style>
+</head>
+<body>
+  <div class="row">
+        <h1>ព័ត៌មានបន្ថែម</h1>
+
+        <div class="field">
+          <label for="firstName">ឪពុកឈ្មោះ</label>
+          <input type="text" placeholder="dasdjfjalkfalsk">
+        </div>
+
+             <div class="field">
+              <label for="firstName">លេខទូរស័ព្ទ</label>
+              <input type="text" placeholder="លេខទូរស័ព្ទ (បើមាន)">
+              </div>
+
+              <div class="field">
+                <label for="firstName">ម្តាយឈ្មោះ</label>
+                <input type="text" placeholder="dfghj">
+              </div>
+
+              <div class="field">
+                <label for="firstName">លេខទូរស័ព្ទ</label>
+                <input type="text" placeholder="លេខទូរស័ព្ទម្តាយ (បើមាន)">
+              </div>
+
+              <div class="field">
+                <label for="firstName">ឈ្មោះសាលារៀនរបស់ប្អូន</label>
+                <input type="text" placeholder="វិទ្យាល័យបាក់ទូក">
+              
+              <label for="firstName">ឈ្មោះសាលារៀនរបស់ប្អូន</label>
+              <input type="text" placeholder="មកពីខេត្ត/ក្រុង">
+              
+
+              </div>
+       <input type="text"
+       id="firstName" name="firstName"
+       placeholder="លេខទូរស័ព្ទ (បើមាន)"
+       required>
+       </div>
+       
+             <div>
+                 <input type="text"
+       id="firstName" name="firstName"
+       placeholder=""
+       required>
+       <input type="text"
+       id="firstName" name="firstName"
+       placeholder="លេខទូរស័ព្ទម្តាយ (បើមាន)"
+       required>
+       </div>
+       <label for="firstName">ឈ្មោះសាលារៀនរបស់ប្អូន</label>
+             <div>
+                 <input type="text"
+       id="firstName" name="firstName"
+       placeholder="វិទ្យាល័យបាក់ទូក"
+       required>
+       <input type="text"
+       id="firstName" name="firstName"
+       placeholder="មកពីខេត្ត/ក្រុង"
+       required>
+       </div>
+</body>
+</html>

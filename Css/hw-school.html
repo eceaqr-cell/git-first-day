@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        label::after{
+            content: '*';
+            color:red
+        }
+        .dob{
+  display:flex;
+  gap:10px;
+}
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: aliceblue;
+            padding: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+    .container{
+        max-width: 1200px;
+        border-radius: 10px;
+        margin-left: 100px;
+        margin: 0;
+    }
+    .form-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .date {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+       
+        
+    }
+     select,input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .inline-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+    </style>
+</head>
+<body class="p-8">
+    <div class="max-w-6xl mx-auto bg-white p-10 rounded-lg shadow-sm">
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold mb-6">ព័ត៌មានផ្ទាល់ខ្លួន</h2>
+                
+                <div>
+                    <label class="block text-gray-700">គោត្តនាម និងនាម <span class="text-red-500">*</span></label>
+                    <input type="text" placeholder="ចាំស្អែក" class="w-full border p-2 rounded mt-1 focus:outline-blue-500">
+                </div>
+
+                <div>
+                    <label class="block text-gray-700">គោត្តនាម និងនាម (ភាសាអង់គ្លេស) <span class="text-red-500">*</span></label>
+                    <input type="text" placeholder="ដាក់អត់" class="w-full border p-2 rounded mt-1 focus:outline-blue-500">
+                </div>
+
+                <div>
+                    <label class="block text-gray-700">ភេទ <span class="text-red-500">*</span></label>
+                    <select class="w-full border p-2 rounded mt-1 focus:outline-blue-500">
+                        <option>ភេទ</option>
+                        <option>ប្រុស</option>
+                        <option>ស្រី</option>
+                    </select>
+                    
+                </div>
+
+                <div class="grid grid-cols-3 gap-2">
+                    <div class="col-span-3"><label class="text-gray-700">ថ្ងៃខែឆ្នាំកំណើត <span class="text-red-500">*</span></label></div>
+                    <input type="text" placeholder="ថ្ងៃទី" class="border p-2 rounded">
+                    <select class="border p-2 rounded">
+                      <option>ខែ</option>
+                      <option>មករា</option>
+                      <option>កុម្ភះ</option>
+                      <option>មីនា</option>
+                      <option>មេសា</option>
+                      <option>ឧសភា</option>
+                      <option>មិថុនា</option>
+                      <option>កក្កដា</option>
+                      <option>សីហា</option>
+                      <option>កញ្ញា</option>
+                      <option>តុលា</option>
+                      <option>វិច្ឆិកា</option>
+                      <option>ធ្នូ</option>
+                    </select>
+                    <input type="text" placeholder="ឆ្នាំ" class="border p-2 rounded">
+                </div>
+
+                <div>
+                    <label class="block text-gray-700">ទីកន្លែងកំណើត <span class="text-red-500">*</span></label>
+                    <select class="w-full border p-2 rounded mt-1">
+                      <option>សូមជ្រើសរើសខេត្ត/ក្រុង</option>
+                      <option>ខេត្តព្រះវិហារ</option>
+                      <option>ខេត្តព្រៃវែង</option>
+                      <option>ខេត្តកំពុងចាម</option>
+                      <option>ខេត្តតាកែវ</option>
+                      <option>ខេត្តបាត់ដំបង់</option>
+                      <option>ខេត្តស្វាយរៀង</option>
+                      <option>ខេត្តមណ្ឌលគីរី</option>
+                      <option>ខេត្តបន្ទាយមានជ័យ</option>
+                      <option>ខេត្តសៀមរាប</option>
+                      <option>ខេត្តកណ្តាល</option>
+                      <option>ខេត្តកោះកុង</option>
+                      <option>ខេត្តរតនាគីរី</option>
+                      <option>ខេត្តឧត្តមានជ័យ</option>
+                      <option>ខេត្តកំពុងធំ</option>
+                      <option>ខេត្តស្ទឹងត្រែង</option>
+                      <option>ខេត្តកំពុងស្ពឺ</option>
+                      <option>ខេត្តក្រចេះ</option>
+                      <option>ខេត្តពោធ៍សាត់</option>
+                      <option>ខេត្តព្រះសីហនុ</option>
+                      <option>ខេត្តកំពុងឆ្នាំ</option>
+
+
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-gray-700">លេខទូរស័ព្ទ ទំនាក់ទំនង (Telegram) <span class="text-red-500">*</span></label>
+                    <input type="text" placeholder="099999999" class="w-full border p-2 rounded mt-1">
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold mb-6">ព័ត៌មានបន្ថែម</h2>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-gray-700">ឪពុកឈ្មោះ</label>
+                        <input type="text" placeholder="" class="w-full border p-2 rounded mt-1">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700">លេខទូរស័ព្ទឪពុក</label>
+                        <input type="text" placeholder="088888888" class="w-full border p-2 rounded mt-1">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-gray-700">ម្តាយឈ្មោះ</label>
+                        <input type="text" placeholder="" class="w-full border p-2 rounded mt-1">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700">លេខទូរស័ព្ទម្តាយ</label>
+                        <input type="text" placeholder="077777777" class="w-full border p-2 rounded mt-1">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-gray-700">ឈ្មោះសាលារៀនរបស់ប្អូន</label>
+                        <input type="text" placeholder="វិទ្យាល័យបាក់ទូក" class="w-full border p-2 rounded mt-1">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700">មកពីខេត្ត/ក្រុង</label>
+                        <select class="w-full border p-2 rounded mt-1">
+                          <option>សូមជ្រើសរើសខេត្ត/ក្រុង</option>
+                          <option>ខេត្តព្រះវិហារ</option>
+                      <option>ខេត្តព្រៃវែង</option>
+                      <option>ខេត្តកំពុងចាម</option>
+                      <option>ខេត្តតាកែវ</option>
+                      <option>ខេត្តបាត់ដំបង់</option>
+                      <option>ខេត្តស្វាយរៀង</option>
+                      <option>ខេត្តមណ្ឌលគីរី</option>
+                      <option>ខេត្តបន្ទាយមានជ័យ</option>
+                      <option>ខេត្តសៀមរាប</option>
+                      <option>ខេត្តកណ្តាល</option>
+                      <option>ខេត្តកោះកុង</option>
+                      <option>ខេត្តរតនាគីរី</option>
+                      <option>ខេត្តឧត្តមានជ័យ</option>
+                      <option>ខេត្តកំពុងធំ</option>
+                      <option>ខេត្តស្ទឹងត្រែង</option>
+                      <option>ខេត្តកំពុងស្ពឺ</option>
+                      <option>ខេត្តក្រចេះ</option>
+                      <option>ខេត្តពោធ៍សាត់</option>
+                      <option>ខេត្តព្រះសីហនុ</option>
+                      <option>ខេត្តកំពុងឆ្នាំ</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-gray-700">ទទួលបាននិទ្ទេសរួម(បើមាន) <span class="text-red-500"></span></label>
+                    <select class="w-full border p-2 rounded mt-1 focus:outline-blue-500">
+                        <option>ជ្រើសរើសនិទ្ទេស</option>
+                        <option>A</option>
+                        <option>B</option>
+                        <option>C</option>
+                        <option>D</option>
+                        <option>E</option>
+                        <option>F</option>
+                    </select>
+                    
+                </div>
+
+                <div>
+                    <label class="block text-gray-700">អាសយដ្ឋានបច្ចុប្បន្ន <span class="text-red-500"></span></label>
+                    <select class="w-full border p-2 rounded mt-1 focus:outline-blue-500">
+                        <option>សូមជ្រើសរលសខេត្ត</option>
+                        <option>ខេត្តព្រះវិហារ</option>
+                      <option>ខេត្តព្រៃវែង</option>
+                      <option>ខេត្តកំពុងចាម</option>
+                      <option>ខេត្តតាកែវ</option>
+                      <option>ខេត្តបាត់ដំបង់</option>
+                      <option>ខេត្តស្វាយរៀង</option>
+                      <option>ខេត្តមណ្ឌលគីរី</option>
+                      <option>ខេត្តបន្ទាយមានជ័យ</option>
+                      <option>ខេត្តសៀមរាប</option>
+                      <option>ខេត្តកណ្តាល</option>
+                      <option>ខេត្តកោះកុង</option>
+                      <option>ខេត្តរតនាគីរី</option>
+                      <option>ខេត្តឧត្តមានជ័យ</option>
+                      <option>ខេត្តកំពុងធំ</option>
+                      <option>ខេត្តស្ទឹងត្រែង</option>
+                      <option>ខេត្តកំពុងស្ពឺ</option>
+                      <option>ខេត្តក្រចេះ</option>
+                      <option>ខេត្តពោធ៍សាត់</option>
+                      <option>ខេត្តព្រះសីហនុ</option>
+                      <option>ខេត្តកំពុងឆ្នាំ</option>
+                    </select>
+                    
+                </div>
+
+                <div>
+                    <label class="block text-gray-700">ស្គាល់ ISTAD តាមរយៈ៖</label>
+                    <input type="text" placeholder="សូមបញ្ជាក់ពីរបៀបដែលអ្នកបានស្គាល់ ISTAD" class="w-full border p-2 rounded mt-1">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-gray-700">អ្នកណែនាំឲ្យចុះឈ្មោះរៀន (បើមាន)</label>
+                        <input type="text" placeholder="គ្រូ​ ឬមិត្តភក្តិ ផ្សេងៗ" class="w-full border p-2 rounded mt-1">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700">ត្រូវជា (បើមាន)</label>
+                        <input type="text" placeholder="ពូ ឬ មិត្តភក្តិ ផ្សេងៗ" class="w-full border p-2 rounded mt-1">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-gray-700">រូបថត (បើមាន)</label>
+                    <div class="mt-2 border-2 border-dashed border-gray-300 rounded-lg p-6 flex flex-col items-center justify-center bg-gray-50">
+                        <svg class="w-10 h-10 text-blue-500 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                        </svg>
+
+                        <span class="text-blue-600 font-medium">រូបថត
+
+                        </span>
+                        <p class="text-xs text-gray-500 mt-1 text-center">សូមបង្ហោះរូបថតដែលអាចមើលឃើញមុខរបស់អ្នក។<br>ប្រភេទឯកសារ JPG, PNG ឬ PDF, ទំហំមិនលើសពី 10MB</p>
+                        
+                    </div>
+                    <label for="block text-gray-700">គំរូរូបថត</label>
+                    <div class="box avatar">
+                      <img src="https://media.licdn.com/dms/image/v2/D4D03AQHHxPIt9DIWcw/profile-displayphoto-scale_200_200/B4DZkbrup3GQAY-/0/1757106072780?e=2147483647&v=beta&t=SUcu2SGPSZVigO4QkLBTXGLuIM15j3HPWADEpUu3-5w" alt="គំរូរូបថត">
+                        
+                    </div>
+                </div>
+
+                
+
+                <div class="flex justify-end mt-6">
+                    <button type="submit" class="bg-blue-900 text-white px-8 py-2 rounded shadow-lg hover:bg-blue-800 transition">ចុះឈ្មោះ</button>
+                </div>
+
+                
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

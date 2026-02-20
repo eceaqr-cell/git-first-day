@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Grid Layout Demo</title>
+  <style>
+    body{
+  margin:0;
+  padding:30px;
+  background:#eaeaea;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.relative{ position:relative; }
+.new{
+    position:absolute;
+    top:-10px;
+    left:-10px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:22px;
+}
+
+/* Card style */
+.card{
+  background: white;
+  
+  padding:20px;
+
+}
+
+.card{
+  background:white;
+  
+  padding:20px;
+  border-radius: 0;
+  box-shadow: none;
+  background-image: linear-gradient(#eee 1px, transparent 1px),
+                    linear-gradient(90deg, #eee 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: rgb(7, 7, 134);
+}
+.dark{
+  background:black;
+  color:white;
+}
+.dark h1{ 
+  color:white;
+ }
+.purple{
+  background: blueviolet;
+  color:white;
+}
+.purple h2{ color:white; }
+
+/* Grid spans */
+.span2{ grid-column: span 2; }
+.span3{ grid-column: span 3; }
+
+/* Responsive */
+@media(max-width:900px){
+  .grid{ grid-template-columns: repeat(3,1fr); }
+  .span3{ grid-column: span 2; }
+}
+
+@media(max-width:500px){
+  .grid{ grid-template-columns: 1fr; }
+  .span2,.span3{ grid-column: span 1; }
+}
+
+  </style>
+</head>
+
+<body>
+  <!-- div -->
+<div class="grid">
+
+  <div class="card dark span3">
+    <h1>CSS Grid Layout</h1>
+    <p>This site is a collection of examples, video and other information to help you learn CSS Grid Layout.Developed and maintainedd by Rachel Andrew.</p>
+  </div>
+
+  <div class="card">
+    <h2>The Video Tutorial</h2>
+    <p>A collection of short videos demonstrating CSS Grid.</p>
+  </div>
+
+  <div class="card purple span3">
+    <h2>Get Started Guide</h2>
+    <p>A structured guide to resources that will help you to start learning CSS Grid Layout.</p>
+  </div>
+
+  <div class="card">
+    <h2>The Examples</h2>
+    <p>Small examples of the CSS Grid Layout specification.</p>
+  </div>
+
+  <div class="card">
+    <h2>Patterns</h2>
+    <p>Grab & Go example patterns.</p>
+  </div>
+
+  <div class="card span2">
+    <h2>Resources</h2>
+    <p>Articles, tutorials and conference presentations.</p>
+  </div>
+
+  <div class="card">
+    <h2>CSS Layout News</h2>
+    <p>Weekly email full of CSS Layout links.</p>
+  </div>
+
+  <div class="card">
+    <h2>Questions?</h2>
+    <p>Ask me anything about Grid Layout.</p>
+  </div>
+
+  <div class="card">
+    <h2>About CSS Grid</h2>
+    <p>What even is this? Do I need to care?</p>
+  </div>
+
+  <div class="card spac">
+    <h2>News</h2>
+    <p>Infrequent updates on this site.</p>
+  </div>
+
+  <div class="card span3">
+    <h2>GridBugs!</h2>
+    <p>If you have found a bug in a browser, check this site.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
